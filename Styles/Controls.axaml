@@ -1,0 +1,25 @@
+<Style xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+	<!-- Button -->
+	<Style Selector="Button">
+		<Setter Property="Background" Value="{DynamicResource PrimaryBrush}"/>
+		<Setter Property="Foreground" Value="{DynamicResource ForegroundBrush}"/>
+		<Setter Property="CornerRadius" Value="5"/>
+		<Setter Property="Padding" Value="10,5"/>
+	</Style>
+
+	<!-- TextBox -->
+	<Style Selector="TextBox">
+		<Setter Property="BorderBrush" Value="{DynamicResource PrimaryBrush}"/>
+		<Setter Property="Foreground" Value="{DynamicResource ForegroundBrush}"/>
+		<Setter Property="Background" Value="{DynamicResource BackgroundBrush}"/>
+		<Setter Property="CornerRadius" Value="3"/>
+		<Setter Property="Padding" Value="5"/>
+	</Style>
+
+	<!-- Window -->
+	<Style Selector="Window">
+		<Setter Property="Background" Value="{DynamicResource BackgroundBrush}"/>
+		<Setter Property="Foreground" Value="{DynamicResource ForegroundBrush}"/>
+	</Style>
+</Style>

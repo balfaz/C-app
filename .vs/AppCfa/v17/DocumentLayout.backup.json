@@ -1,0 +1,254 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\styles\\controls.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:styles\\controls.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\styles\\colors.light.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:styles\\colors.light.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\styles\\colors.dark.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:styles\\colors.dark.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\views\\inventario\\ucarticoli.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:views\\inventario\\ucarticoli.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\views\\ucdashboard.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:views\\ucdashboard.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\views\\inventario\\ucmagazzini.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:views\\inventario\\ucmagazzini.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\views\\ucdashboard.axaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:views\\ucdashboard.axaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\views\\ucdashboard.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:views\\ucdashboard.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\views\\inventario\\ucmagazzini.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:views\\inventario\\ucmagazzini.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|d:\\documents\\progetti\\cfa\\csharp\\appcfa\\views\\inventario\\ucarticoli.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D92495-8E90-E0A2-7BF8-84A0C9E1F8E7}|AppCfa.csproj|solutionrelative:views\\inventario\\ucarticoli.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Controls.axaml",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Styles\\Controls.axaml",
+              "RelativeDocumentMoniker": "Styles\\Controls.axaml",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Styles\\Controls.axaml",
+              "RelativeToolTip": "Styles\\Controls.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-02T16:23:39.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\App.axaml.cs",
+              "RelativeDocumentMoniker": "App.axaml.cs",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\App.axaml.cs",
+              "RelativeToolTip": "App.axaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAzwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:41:40.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.axaml",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\App.axaml",
+              "RelativeDocumentMoniker": "App.axaml",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\App.axaml",
+              "RelativeToolTip": "App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-02T14:27:57.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Colors.Dark.axaml",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Styles\\Colors.Dark.axaml",
+              "RelativeDocumentMoniker": "Styles\\Colors.Dark.axaml",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Styles\\Colors.Dark.axaml",
+              "RelativeToolTip": "Styles\\Colors.Dark.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-02T15:37:55.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Colors.Light.axaml",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Styles\\Colors.Light.axaml",
+              "RelativeDocumentMoniker": "Styles\\Colors.Light.axaml",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Styles\\Colors.Light.axaml",
+              "RelativeToolTip": "Styles\\Colors.Light.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-02T15:36:42.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UCDashboard.axaml.cs",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\UCDashboard.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\UCDashboard.axaml.cs",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\UCDashboard.axaml.cs",
+              "RelativeToolTip": "Views\\UCDashboard.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:15:34.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UCDashboard.axaml",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\UCDashboard.axaml",
+              "RelativeDocumentMoniker": "Views\\UCDashboard.axaml",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\UCDashboard.axaml",
+              "RelativeToolTip": "Views\\UCDashboard.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-02T09:15:33.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.axaml.cs",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\MainWindow.axaml.cs",
+              "RelativeToolTip": "MainWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T08:05:34.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "MainWindow.axaml",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\MainWindow.axaml",
+              "RelativeToolTip": "MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-30T15:11:02.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UCMagazzini.axaml.cs",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\Inventario\\UCMagazzini.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\Inventario\\UCMagazzini.axaml.cs",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\Inventario\\UCMagazzini.axaml.cs",
+              "RelativeToolTip": "Views\\Inventario\\UCMagazzini.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:18:43.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UCMagazzini.axaml",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\Inventario\\UCMagazzini.axaml",
+              "RelativeDocumentMoniker": "Views\\Inventario\\UCMagazzini.axaml",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\Inventario\\UCMagazzini.axaml",
+              "RelativeToolTip": "Views\\Inventario\\UCMagazzini.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-02T09:18:44.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UCDashboard.axaml",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\UCDashboard.axaml",
+              "RelativeDocumentMoniker": "Views\\UCDashboard.axaml",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\UCDashboard.axaml",
+              "RelativeToolTip": "Views\\UCDashboard.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-02T09:24:45.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UCArticoli.axaml",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\Inventario\\UCArticoli.axaml",
+              "RelativeDocumentMoniker": "Views\\Inventario\\UCArticoli.axaml",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\Inventario\\UCArticoli.axaml",
+              "RelativeToolTip": "Views\\Inventario\\UCArticoli.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-02T07:41:33.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UCArticoli.axaml.cs",
+              "DocumentMoniker": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\Inventario\\UCArticoli.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\Inventario\\UCArticoli.axaml.cs",
+              "ToolTip": "D:\\Documents\\progetti\\cfa\\csharp\\AppCfa\\Views\\Inventario\\UCArticoli.axaml.cs",
+              "RelativeToolTip": "Views\\Inventario\\UCArticoli.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T07:41:32.366Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

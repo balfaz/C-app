@@ -1,0 +1,69 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AppCfa"
+        mc:Ignorable="d" 
+        x:Class="AppCfa.MainWindow"		
+        Title="AppCfa" Width="800" Height="500"
+        PointerMoved="Window_PointerMoved"
+        KeyDown="Window_KeyDown">
+	<Window.Resources>
+		<local:WidthToPercentConverter x:Key="WidthToPercentConverter"/>
+	</Window.Resources>
+	<DockPanel>
+		<Grid DockPanel.Dock="Top" Background="#f7f7f7" Height="50">
+			<Grid.ColumnDefinitions>
+				<ColumnDefinition Width="Auto"/>
+				<ColumnDefinition Width="Auto"/>
+				<ColumnDefinition Width="*"/>
+				<ColumnDefinition Width="Auto"/>
+				<ColumnDefinition Width="Auto"/>				
+			</Grid.ColumnDefinitions>
+			<StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center" Margin="10,0,20,0" >
+				<!--<Image Source="AppCfa/Assets/logo_s.png" Width="32" Height="32"/>-->
+				<TextBlock Text="AppCfa" Foreground="Black"  VerticalAlignment="Center" Margin="10,0,0,0" FontSize="18" FontWeight="Bold"/>
+			</StackPanel>
+
+			<!-- Hamburger menu -->
+			<Button Grid.Column="1" Content="☰" Width="40" Height="40"
+					Background="Transparent" Foreground="Black"
+					Click="Hamburger_Click" VerticalAlignment="Center" Margin="0,0,10,0"/>
+
+			<!-- Search Box -->
+			<TextBox Grid.Column="2" Watermark="Cerca..." Margin="10,8" VerticalAlignment="Center" MaxWidth="300" HorizontalAlignment="Left"/>
+
+			<!-- User info -->
+			<StackPanel Grid.Column="3" Orientation="Horizontal" VerticalAlignment="Center" Margin="5">
+				<TextBlock Text="Utente: Admin" Foreground="Black" VerticalAlignment="Center" Margin="5"/>
+				<!--<Image Source="/Assets/user.png" Width="24" Height="24" Margin="5,0"/>-->
+			</StackPanel>
+
+			<!-- Exit button -->
+			<Button Grid.Column="4" Content="Esci" Margin="10,8" VerticalAlignment="Center" HorizontalAlignment="Right"
+					Click=""/>
+		</Grid>	
+
+	<SplitView x:Name="MainSplitView" IsPaneOpen="True" DisplayMode="Overlay" 
+			   OpenPaneLength="{Binding Bounds.Width, RelativeSource={RelativeSource AncestorType=Window}, Converter={StaticResource WidthToPercentConverter}}" 
+			   Background="#2d2d2d">
+		<SplitView.Pane>			
+			<StackPanel Spacing="5" Margin="5" Background="#eee">
+				<!--<Button Content="☰" Width="40" Click="Hamburger_Click"/>-->
+				<Button Content="Home" Click="BtnHome_Click" Foreground="Black"/>
+				<Expander Header="Inventario" >
+					<StackPanel>
+						<Button Content="Magazzini" Click="BtnMagazzini_Click"/>
+						<Button Content="Articoli" Click="BtnArticolo_Click"/>						
+					</StackPanel>
+					</Expander>
+				</StackPanel>			
+		</SplitView.Pane>
+		<SplitView.Content>
+			<Border CornerRadius="10, 0,0,0">				
+				<TabControl x:Name="MainTabControl"/>
+			</Border>
+		</SplitView.Content>
+	</SplitView>
+	</DockPanel>
+</Window>

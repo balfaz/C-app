@@ -1,0 +1,19 @@
+﻿using Avalonia.Controls;
+using Avalonia.Controls.Primitives;
+using System.Collections;
+using System.Collections.Generic;
+
+namespace AppCfa;
+
+public partial class MainWindow : Window
+{
+    public MainWindow()
+    {
+        InitializeComponent();
+    }
+
+    private void BtnArticolo_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+    {      
+        MainContent.Content = new UCArticoli();
+    }
+}

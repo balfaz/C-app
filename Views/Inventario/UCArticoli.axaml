@@ -1,0 +1,9 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="AppCfa.UCArticoli">
+    <StackPanel Margin="20">
+        <TextBlock Text="Gestione Articoli" FontSize="20" />
+        <TextBox Watermark="Nome Articolo" />
+        <Button Content="Salva"/>
+    </StackPanel>
+</UserControl>

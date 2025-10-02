@@ -1,0 +1,8 @@
+<Style xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+	<Color x:Key="SeedColor">#6200EE</Color>
+
+	<SolidColorBrush x:Key="PrimaryBrush" Color="{StaticResource SeedColor}"/>
+	<SolidColorBrush x:Key="BackgroundBrush">#FFFFFF</SolidColorBrush>
+	<SolidColorBrush x:Key="ForegroundBrush">#000000</SolidColorBrush>
+</Style>

@@ -1,0 +1,88 @@
+﻿using Avalonia.Controls;
+using Avalonia.Controls.Primitives;
+using Avalonia.Interactivity;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace AppCfa;
+
+public partial class MainWindow : Window
+{
+    private class TabInfo
+    {
+        public string Header { get; set; } = "";
+        public UserControl Content { get; set; } = null!;
+    }
+
+    private readonly List<TabInfo> _tabs = new();
+
+    public MainWindow()
+    {
+        InitializeComponent();
+        LoadDashboardTab();
+    }
+
+    private void LoadDashboardTab()
+    {
+        _tabs.Clear();
+        _tabs.Add(new TabInfo { Header = "Home", Content = new UCDashboard() });
+        RefreshTabs();
+        MainTabControl.SelectedIndex = 0;
+    }
+
+    private void RefreshTabs()
+    {
+        MainTabControl.ItemsSource = _tabs.Select(tab => new TabItem
+        {
+            Header = tab.Header,
+            Content = tab.Content
+        }).ToList();
+    }
+
+    private void BtnHome_Click(object? sender, RoutedEventArgs e)
+    {
+        var dashboardTab = _tabs.FirstOrDefault(t => t.Header == "Home");
+        if (dashboardTab == null)
+        {
+            _tabs.Insert(0, new TabInfo { Header = "Home", Content = new UCDashboard() });
+        }
+        else
+        {
+            _tabs.Remove(dashboardTab);
+            _tabs.Insert(0, dashboardTab);
+        }
+        RefreshTabs();
+        MainTabControl.SelectedIndex = 0;
+    }
+
+    private void BtnArticolo_Click(object? sender, RoutedEventArgs e)
+    {
+        AddOrFocusTab("Articoli", new UCArticoli());
+    }
+
+    private void BtnMagazzini_Click(object? sender, RoutedEventArgs e)
+    {
+        // Placeholder: implement UCMagazzini if needed
+        AddOrFocusTab("Magazzini", new UserControl { Content = new TextBlock { Text = "Gestione Magazzini" } });
+    }
+
+    private void AddOrFocusTab(string header, UserControl content)
+    {
+        var tab = _tabs.FirstOrDefault(t => t.Header == header);
+        if (tab == null)
+        {
+            _tabs.Add(new TabInfo { Header = header, Content = content });
+            RefreshTabs();
+            MainTabControl.SelectedIndex = _tabs.Count - 1;
+        }
+        else
+        {
+            MainTabControl.SelectedIndex = _tabs.IndexOf(tab);
+        }
+    }
+
+    private void Hamburger_Click(object? sender, RoutedEventArgs e)
+    {
+        MainSplitView.IsPaneOpen = !MainSplitView.IsPaneOpen;
+    }
+}
